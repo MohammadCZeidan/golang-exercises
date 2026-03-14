@@ -1,0 +1,10 @@
+# Golang Exercises
+
+This repository contains Go programming exercises and mini projects created while learning Golang.
+
+Topics covered:
+- Go syntax and fundamentals
+- Algorithms and data structures
+- Goroutines and concurrency
+- REST API development
+- CLI tools
