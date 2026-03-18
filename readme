@@ -17,7 +17,6 @@ Each topic has its own folder with a `main.go` file. To run an example:
 1. Navigate to the folder (e.g., `cd basis`)
 2. Run `go run main.go`
 
-For the API example, it starts a server on port 8080. Use a tool like curl to test endpoints.
 
 For the pantry example, run `go run Pantry/main.go`. It starts on port `8081` and uses a cleaner separation:
 - `controllers/` for HTTP handling
@@ -54,13 +53,3 @@ The `.gitignore` file tells Git which files or directories to ignore when tracki
 2. **Avoid committing secrets**: Like API keys or passwords
 3. **Prevent conflicts**: Different environments might generate different files
 4. **Save space**: Don't upload large, generated files to GitHub
-
-### How to check what's ignored:
-
-Run `git status --ignored` to see ignored files.
-
-### Learning tip:
-
-Always create a `.gitignore` at the start of a new project. You can find templates for different languages at https://github.com/github/gitignore
-
-For the CLI example, run with arguments: `go run main.go 10 + 5`
