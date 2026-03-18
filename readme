@@ -8,3 +8,59 @@ Topics covered:
 - Goroutines and concurrency
 - REST API development
 - CLI tools
+- Layered MVC-style pantry API structure
+
+## How to Run
+
+Each topic has its own folder with a `main.go` file. To run an example:
+
+1. Navigate to the folder (e.g., `cd basis`)
+2. Run `go run main.go`
+
+For the API example, it starts a server on port 8080. Use a tool like curl to test endpoints.
+
+For the pantry example, run `go run Pantry/main.go`. It starts on port `8081` and uses a cleaner separation:
+- `controllers/` for HTTP handling
+- `services/` for business logic
+- `repositories/` for data access
+- `clients/` for external API calls
+- `models/` for shared entities
+- `routes/` for endpoint registration
+
+For the CLI example, run with arguments: `go run main.go 10 + 5`
+
+## .gitignore
+
+The `.gitignore` file tells Git which files or directories to ignore when tracking changes in your repository. This is important because you don't want to commit files that are:
+
+- Generated automatically (like binaries)
+- Contain sensitive information
+- Are specific to your local environment
+- Are large and unnecessary
+
+### What our .gitignore includes:
+
+- **Binaries**: `*.exe`, `*.dll`, etc. - Compiled Go programs
+- **Test files**: `*.test` - Files created by `go test -c`          
+- **Coverage output**: `*.out` - From `go test -cover`
+- **Go workspace**: `go.work` - If using Go workspaces
+- **IDE files**: `.vscode/`, `.idea/` - Editor-specific files
+- **OS files**: `.DS_Store`, `Thumbs.db` - Operating system generated files
+- **Logs and temp files**: `*.log`, `*.tmp` - Temporary files
+
+### Why use .gitignore?
+
+1. **Keep repository clean**: Only track source code and necessary files
+2. **Avoid committing secrets**: Like API keys or passwords
+3. **Prevent conflicts**: Different environments might generate different files
+4. **Save space**: Don't upload large, generated files to GitHub
+
+### How to check what's ignored:
+
+Run `git status --ignored` to see ignored files.
+
+### Learning tip:
+
+Always create a `.gitignore` at the start of a new project. You can find templates for different languages at https://github.com/github/gitignore
+
+For the CLI example, run with arguments: `go run main.go 10 + 5`
